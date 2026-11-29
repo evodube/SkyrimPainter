@@ -1,0 +1,9 @@
+Downloading https://github.com/ocornut/imgui/archive/v1.90.tar.gz -> ocornut-imgui-v1.90.tar.gz
+Successfully downloaded ocornut-imgui-v1.90.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/ocornut-imgui-v1.90.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/imgui/src/v1.90-50a33a9677.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/imgui_x64-windows-static-md/share/imgui/copyright
+-- Performing post-build validation

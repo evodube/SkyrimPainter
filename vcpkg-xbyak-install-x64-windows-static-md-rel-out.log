@@ -1,0 +1,13 @@
+Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/xbyak/x64-windows-static-md-rel'
+
+Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v -v -j5 install
+[0/1] C:\Windows\system32\cmd.exe /C "cd /D D:\a\SkyrimPainter\SkyrimPainter\vcpkg\buildtrees\xbyak\x64-windows-static-md-rel && D:\a\SkyrimPainter\SkyrimPainter\vcpkg\downloads\tools\cmake-3.31.10-windows\cmake-3.31.10-windows-x86_64\bin\cmake.exe -P cmake_install.cmake"
+-- Install configuration: "Release"
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/lib/cmake/xbyak/xbyak-config.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/lib/cmake/xbyak/xbyak-config-version.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/lib/cmake/xbyak/xbyak-targets.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/include/xbyak/xbyak.h
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/include/xbyak/xbyak_bin2hex.h
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/include/xbyak/xbyak_mnemonic.h
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/include/xbyak/xbyak_util.h
+

@@ -1,0 +1,9 @@
+Downloading https://github.com/nothings/stb/archive/f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz -> nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+Successfully downloaded nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/stb/src/4ef78b4e31-bf024d35de.clean
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/FindStb.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/vcpkg-cmake-wrapper.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/usage
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/copyright
+-- Performing post-build validation

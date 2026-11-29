@@ -1,0 +1,771 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      The system is: Windows - 10.0.20348 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe 
+      Build flags: /nologo;/DWIN32;/D_WINDOWS;/utf-8;/GR;/EHsc;/MP
+      Id flags:  
+      
+      The output was:
+      0
+      CMakeCXXCompilerId.cpp
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is MSVC, found in:
+        D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/3.31.10/CompilerIdCXX/CMakeCXXCompilerId.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:1289 (message)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        main.c
+        Note: including file: D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\ShowIncludes\\foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-0luf3t"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-0luf3t"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-0luf3t'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_89ec4
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP   /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd /showIncludes /FoCMakeFiles\\cmTC_89ec4.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_89ec4.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\downloads\\tools\\cmake-3.31.10-windows\\cmake-3.31.10-windows-x86_64\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\downloads\\tools\\cmake-3.31.10-windows\\cmake-3.31.10-windows-x86_64\\bin\\cmake.exe -E vs_link_exe --msvc-ver=1944 --intdir=CMakeFiles\\cmTC_89ec4.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_89ec4.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_89ec4.exe /implib:cmTC_89ec4.lib /pdb:cmTC_89ec4.pdb /version:0.0 /machine:x64  /nologo    /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/PROGRA~1/MICROS~2/2022/ENTERP~1/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/PROGRA~1/MICROS~2/2022/ENTERP~1/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35230.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:47 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WALL"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-b632h3"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-b632h3"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WALL"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-b632h3'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_55960
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WALL  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wall /showIncludes /FoCMakeFiles\\cmTC_55960.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_55960.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-b632h3\\src.cxx
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\downloads\\tools\\cmake-3.31.10-windows\\cmake-3.31.10-windows-x86_64\\bin\\cmake.exe -E vs_link_exe --msvc-ver=1944 --intdir=CMakeFiles\\cmTC_55960.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_55960.dir\\src.cxx.obj  /out:cmTC_55960.exe /implib:cmTC_55960.lib /pdb:cmTC_55960.pdb /version:0.0 /machine:x64  /nologo    /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:48 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WEXTRA"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-9xu6pw"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-9xu6pw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-9xu6pw'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_2b9c1
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WEXTRA  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wextra /showIncludes /FoCMakeFiles\\cmTC_2b9c1.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_2b9c1.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-9xu6pw\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_2b9c1.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WEXTRA  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wextra /showIncludes /FoCMakeFiles\\cmTC_2b9c1.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_2b9c1.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-9xu6pw\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wextra'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:49 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WPEDANTIC"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-fmnopj"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-fmnopj"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WPEDANTIC"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-fmnopj'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_65c15
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WPEDANTIC  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wpedantic /showIncludes /FoCMakeFiles\\cmTC_65c15.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_65c15.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-fmnopj\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_65c15.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WPEDANTIC  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wpedantic /showIncludes /FoCMakeFiles\\cmTC_65c15.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_65c15.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-fmnopj\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wpedantic'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:50 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WERROR"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-7xdl9b"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-7xdl9b"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WERROR"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-7xdl9b'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_582fb
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WERROR  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Werror /showIncludes /FoCMakeFiles\\cmTC_582fb.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_582fb.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-7xdl9b\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_582fb.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WERROR  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Werror /showIncludes /FoCMakeFiles\\cmTC_582fb.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_582fb.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-7xdl9b\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Werror'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:51 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WSIGN_CONVERSION"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-pbx4eg"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-pbx4eg"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WSIGN_CONVERSION"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-pbx4eg'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_b9d63
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WSIGN_CONVERSION  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wsign-conversion /showIncludes /FoCMakeFiles\\cmTC_b9d63.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_b9d63.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-pbx4eg\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_b9d63.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WSIGN_CONVERSION  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wsign-conversion /showIncludes /FoCMakeFiles\\cmTC_b9d63.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_b9d63.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-pbx4eg\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wsign-conversion'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:52 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WCONVERSION"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-4eh5eb"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-4eh5eb"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WCONVERSION"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-4eh5eb'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_3e936
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WCONVERSION  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wconversion /showIncludes /FoCMakeFiles\\cmTC_3e936.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_3e936.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-4eh5eb\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_3e936.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WCONVERSION  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wconversion /showIncludes /FoCMakeFiles\\cmTC_3e936.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_3e936.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-4eh5eb\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wconversion'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:53 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WDUPLICATED_COND"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-59v2ga"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-59v2ga"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WDUPLICATED_COND"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-59v2ga'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_73bfc
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WDUPLICATED_COND  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wduplicated-cond /showIncludes /FoCMakeFiles\\cmTC_73bfc.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_73bfc.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-59v2ga\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_73bfc.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WDUPLICATED_COND  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wduplicated-cond /showIncludes /FoCMakeFiles\\cmTC_73bfc.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_73bfc.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-59v2ga\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wduplicated-cond'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:54 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WDUPLICATED_BRANCHES"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-0up5t6"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-0up5t6"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WDUPLICATED_BRANCHES"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-0up5t6'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_519fc
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WDUPLICATED_BRANCHES  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wduplicated-branches /showIncludes /FoCMakeFiles\\cmTC_519fc.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_519fc.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-0up5t6\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_519fc.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WDUPLICATED_BRANCHES  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wduplicated-branches /showIncludes /FoCMakeFiles\\cmTC_519fc.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_519fc.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-0up5t6\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wduplicated-branches'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:55 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WLOGICAL_OP"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-npxj0l"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-npxj0l"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WLOGICAL_OP"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-npxj0l'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_c4389
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WLOGICAL_OP  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wlogical-op /showIncludes /FoCMakeFiles\\cmTC_c4389.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_c4389.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-npxj0l\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_c4389.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WLOGICAL_OP  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wlogical-op /showIncludes /FoCMakeFiles\\cmTC_c4389.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_c4389.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-npxj0l\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wlogical-op'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:56 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WDOUBLE_PROMOTION"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-umnj5u"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-umnj5u"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WDOUBLE_PROMOTION"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-umnj5u'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_1c700
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WDOUBLE_PROMOTION  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wdouble-promotion /showIncludes /FoCMakeFiles\\cmTC_1c700.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_1c700.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-umnj5u\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_1c700.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WDOUBLE_PROMOTION  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wdouble-promotion /showIncludes /FoCMakeFiles\\cmTC_1c700.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_1c700.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-umnj5u\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wdouble-promotion'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:57 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WRANGE_LOOP_ANALYSIS"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-3172d8"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-3172d8"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WRANGE_LOOP_ANALYSIS"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-3172d8'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_10804
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WRANGE_LOOP_ANALYSIS  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wrange-loop-analysis /showIncludes /FoCMakeFiles\\cmTC_10804.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_10804.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-3172d8\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_10804.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WRANGE_LOOP_ANALYSIS  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wrange-loop-analysis /showIncludes /FoCMakeFiles\\cmTC_10804.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_10804.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-3172d8\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wrange-loop-analysis'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:58 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WUNDEF"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-u8u579"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-u8u579"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WUNDEF"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-u8u579'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_5bb1d
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WUNDEF  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wundef /showIncludes /FoCMakeFiles\\cmTC_5bb1d.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_5bb1d.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-u8u579\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_5bb1d.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WUNDEF  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wundef /showIncludes /FoCMakeFiles\\cmTC_5bb1d.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_5bb1d.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-u8u579\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wundef'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/cmake-3.31.10-windows/cmake-3.31.10-windows-x86_64/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:59 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test TOML11_COMPILER_SUPPORTS_WSHADOW"
+    directories:
+      source: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-kpxv6a"
+      binary: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-kpxv6a"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP "
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Z7 /Ob0 /Od /RTC1 "
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_DEBUG_INFORMATION_FORMAT: ""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>$<$<STREQUAL:dynamic,dynamic>:DLL>"
+      VCPKG_CHAINLOAD_TOOLCHAIN_FILE: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg/scripts/toolchains/windows.cmake"
+      VCPKG_CRT_LINKAGE: "dynamic"
+      VCPKG_CXX_FLAGS: ""
+      VCPKG_CXX_FLAGS_DEBUG: ""
+      VCPKG_CXX_FLAGS_RELEASE: ""
+      VCPKG_C_FLAGS: ""
+      VCPKG_C_FLAGS_DEBUG: ""
+      VCPKG_C_FLAGS_RELEASE: ""
+      VCPKG_INSTALLED_DIR: "D:/a/SkyrimPainter/SkyrimPainter/build/vcpkg_installed"
+      VCPKG_LINKER_FLAGS: ""
+      VCPKG_LINKER_FLAGS_DEBUG: ""
+      VCPKG_LINKER_FLAGS_RELEASE: ""
+      VCPKG_PLATFORM_TOOLSET: "v143"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_SET_CHARSET_FLAG: "ON"
+      VCPKG_TARGET_ARCHITECTURE: "x64"
+      VCPKG_TARGET_TRIPLET: "x64-windows-static-md"
+      Z_VCPKG_ROOT_DIR: "D:/a/SkyrimPainter/SkyrimPainter/vcpkg"
+    buildResult:
+      variable: "TOML11_COMPILER_SUPPORTS_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/x64-windows-static-md-rel/CMakeFiles/CMakeScratch/TryCompile-kpxv6a'
+        
+        Run Build Command(s): D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/ninja/1.13.1-windows/ninja.exe -v cmTC_30abf
+        [1/2] C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WSHADOW  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wshadow /showIncludes /FoCMakeFiles\\cmTC_30abf.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_30abf.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-kpxv6a\\src.cxx
+        FAILED: [code=2] CMakeFiles/cmTC_30abf.dir/src.cxx.obj 
+        C:\\PROGRA~1\\MICROS~2\\2022\\ENTERP~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DTOML11_COMPILER_SUPPORTS_WSHADOW  /nologo /DWIN32 /D_WINDOWS /utf-8 /GR /EHsc /MP   /MDd /Z7 /Ob0 /Od /RTC1  -MDd   -Wshadow /showIncludes /FoCMakeFiles\\cmTC_30abf.dir\\src.cxx.obj /FdCMakeFiles\\cmTC_30abf.dir\\ /FS -c D:\\a\\SkyrimPainter\\SkyrimPainter\\vcpkg\\buildtrees\\toml11\\x64-windows-static-md-rel\\CMakeFiles\\CMakeScratch\\TryCompile-kpxv6a\\src.cxx
+        cl : Command line error D8021 : invalid numeric argument '/Wshadow'
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+...

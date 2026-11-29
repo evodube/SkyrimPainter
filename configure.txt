@@ -1,0 +1,364 @@
+-- Running vcpkg install
+A suitable version of cmake was not found (required v3.31.10).
+Downloading https://github.com/Kitware/CMake/releases/download/v3.31.10/cmake-3.31.10-windows-x86_64.zip -> cmake-3.31.10-windows-x86_64.zip
+Successfully downloaded cmake-3.31.10-windows-x86_64.zip
+Extracting cmake...
+Detecting compiler hash for triplet x64-windows...
+Compiler found: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe
+Detecting compiler hash for triplet x64-windows-static-md...
+Compiler found: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe
+The following packages will be built and installed:
+    directxmath:x64-windows-static-md@2025-04-03
+    directxtk:x64-windows-static-md@2025-10-27
+    fmt:x64-windows-static-md@12.1.0
+    imgui[core,dx11-binding]:x64-windows-static-md@1.90#4
+    nlohmann-json:x64-windows-static-md@3.12.0#1
+    rapidcsv:x64-windows-static-md@8.90
+    simpleini:x64-windows-static-md@4.25
+    spdlog:x64-windows-static-md@1.16.0
+    stb:x64-windows-static-md@2024-07-29#1
+    toml11:x64-windows-static-md@4.4.0
+  * vcpkg-cmake:x64-windows@2024-04-23
+  * vcpkg-cmake-config:x64-windows@2024-05-23
+    xbyak:x64-windows-static-md@7.28
+Additional packages (*) will be modified to complete this operation.
+Restored 0 package(s) from D:\a\SkyrimPainter\SkyrimPainter\vcpkg-bincache in 100 us. Use --debug to see more details.
+Installing 1/13 vcpkg-cmake-config:x64-windows@2024-05-23...
+Building vcpkg-cmake-config:x64-windows@2024-05-23...
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg_cmake_config_fixup.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg-port-config.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/copyright
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake-config:x64-windows: 35 ms
+vcpkg-cmake-config:x64-windows package ABI: 55db9005390b4e9ec8099f6b6245c12297d513345eab967f9465e77147085788
+Installing 2/13 vcpkg-cmake:x64-windows@2024-04-23...
+Building vcpkg-cmake:x64-windows@2024-04-23...
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_configure.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_build.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_install.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg-port-config.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/copyright
+-- Performing post-build validation
+Starting submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake:x64-windows: 36.6 ms
+vcpkg-cmake:x64-windows package ABI: 718aa09c5d12b8cd61f907f49d00c69c4f790f1cb6711f1bc07966bbf3330bbf
+Installing 3/13 directxmath:x64-windows-static-md@2025-04-03...
+Building directxmath:x64-windows-static-md@2025-04-03...
+Downloading https://github.com/Microsoft/DirectXMath/archive/apr2025.tar.gz -> Microsoft-DirectXMath-apr2025.tar.gz
+Successfully downloaded Microsoft-DirectXMath-apr2025.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/Microsoft-DirectXMath-apr2025.tar.gz
+-- Applying patch MinGW-fix.patch
+-- Applying patch Linux-SHMath-SAL.patch
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/directxmath/src/apr2025-1285488dd7.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxmath_x64-windows-static-md/share/pkgconfig/DirectXMath.pc
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxmath_x64-windows-static-md/lib/pkgconfig/DirectXMath.pc
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxmath_x64-windows-static-md/share/pkgconfig/DirectXMath.pc
+Downloading msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst, trying https://mirror.msys2.org/mingw/mingw64/mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+Successfully downloaded msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+Downloading msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst, trying https://mirror.msys2.org/msys/x86_64/msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+Successfully downloaded msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxmath_x64-windows-static-md/debug/lib/pkgconfig/DirectXMath.pc
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxmath_x64-windows-static-md/share/directxmath/usage
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxmath_x64-windows-static-md/share/directxmath/copyright
+-- Performing post-build validation
+Starting submission of directxmath:x64-windows-static-md@2025-04-03 to 1 binary cache(s) in the background
+Elapsed time to handle directxmath:x64-windows-static-md: 4.3 s
+directxmath:x64-windows-static-md package ABI: 60d712211c54366a6d6967c2db16e86e63ed83151128c1fc4daba9f3c4e89cbd
+Completed submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in 63.6 ms
+Completed submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in 33.6 ms
+Installing 4/13 directxtk:x64-windows-static-md@2025-10-27...
+Building directxtk:x64-windows-static-md@2025-10-27...
+Downloading https://github.com/Microsoft/DirectXTK/archive/oct2025.tar.gz -> Microsoft-DirectXTK-oct2025.tar.gz
+Successfully downloaded Microsoft-DirectXTK-oct2025.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/Microsoft-DirectXTK-oct2025.tar.gz
+-- Applying patch CMake-build-options-improvements.patch
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/directxtk/src/oct2025-d895e80ef0.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxtk_x64-windows-static-md/lib/pkgconfig/DirectXTK.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxtk_x64-windows-static-md/debug/lib/pkgconfig/DirectXTK.pc
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxtk_x64-windows-static-md/share/directxtk/usage
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/directxtk_x64-windows-static-md/share/directxtk/copyright
+-- Performing post-build validation
+Starting submission of directxtk:x64-windows-static-md@2025-10-27 to 1 binary cache(s) in the background
+Elapsed time to handle directxtk:x64-windows-static-md: 26 s
+directxtk:x64-windows-static-md package ABI: b9a80a42d49a47ba908013e44f0aeaa40ad9eb497ab4913ace1aca668fd0c3f8
+Completed submission of directxmath:x64-windows-static-md@2025-04-03 to 1 binary cache(s) in 82.2 ms
+Installing 5/13 fmt:x64-windows-static-md@12.1.0...
+Building fmt:x64-windows-static-md@12.1.0...
+Downloading https://github.com/fmtlib/fmt/archive/12.1.0.tar.gz -> fmtlib-fmt-12.1.0.tar.gz
+Successfully downloaded fmtlib-fmt-12.1.0.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/fmtlib-fmt-12.1.0.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/fmt/src/12.1.0-54f1f91231.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/fmt_x64-windows-static-md/lib/pkgconfig/fmt.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/fmt_x64-windows-static-md/debug/lib/pkgconfig/fmt.pc
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/fmt_x64-windows-static-md/share/fmt/usage
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/fmt_x64-windows-static-md/share/fmt/copyright
+-- Performing post-build validation
+Starting submission of fmt:x64-windows-static-md@12.1.0 to 1 binary cache(s) in the background
+Elapsed time to handle fmt:x64-windows-static-md: 3.8 s
+fmt:x64-windows-static-md package ABI: 858c856f26ca8684f0bf5e64fca6b933b73c1512c86fe9cda06a2c38b48a2567
+Completed submission of directxtk:x64-windows-static-md@2025-10-27 to 1 binary cache(s) in 2.3 s
+Installing 6/13 imgui[core,dx11-binding]:x64-windows-static-md@1.90#4...
+Building imgui[core,dx11-binding]:x64-windows-static-md@1.90#4...
+Downloading https://github.com/ocornut/imgui/archive/v1.90.tar.gz -> ocornut-imgui-v1.90.tar.gz
+Successfully downloaded ocornut-imgui-v1.90.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/ocornut-imgui-v1.90.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/imgui/src/v1.90-50a33a9677.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/imgui_x64-windows-static-md/share/imgui/copyright
+-- Performing post-build validation
+Starting submission of imgui[core,dx11-binding]:x64-windows-static-md@1.90#4 to 1 binary cache(s) in the background
+Elapsed time to handle imgui:x64-windows-static-md: 8.2 s
+imgui:x64-windows-static-md package ABI: 06e950fe5c471eab327a680fea534bdeb5f94dc3bd11b0f3bdf4a839a9995feb
+Completed submission of fmt:x64-windows-static-md@12.1.0 to 1 binary cache(s) in 286 ms
+Installing 7/13 nlohmann-json:x64-windows-static-md@3.12.0#1...
+Building nlohmann-json:x64-windows-static-md@3.12.0#1...
+Downloading https://github.com/nlohmann/json/archive/v3.12.0.tar.gz -> nlohmann-json-v3.12.0.tar.gz
+Successfully downloaded nlohmann-json-v3.12.0.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/nlohmann-json-v3.12.0.tar.gz
+-- Applying patch fix-4742_std_optional.patch
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/nlohmann-json/src/v3.12.0-087f34fe5c.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/nlohmann-json_x64-windows-static-md/share/pkgconfig/nlohmann_json.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/nlohmann-json_x64-windows-static-md/debug/share/pkgconfig/nlohmann_json.pc
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/nlohmann-json_x64-windows-static-md/share/nlohmann-json/copyright
+-- Performing post-build validation
+Starting submission of nlohmann-json:x64-windows-static-md@3.12.0#1 to 1 binary cache(s) in the background
+Elapsed time to handle nlohmann-json:x64-windows-static-md: 1.9 s
+nlohmann-json:x64-windows-static-md package ABI: 5049a5b4cd02c88c6cee4870c2d9c5dea904f515ad73861b5f4f945a1b9b8cd8
+Completed submission of imgui[core,dx11-binding]:x64-windows-static-md@1.90#4 to 1 binary cache(s) in 682 ms
+Installing 8/13 rapidcsv:x64-windows-static-md@8.90...
+Building rapidcsv:x64-windows-static-md@8.90...
+Downloading https://github.com/d99kris/rapidcsv/archive/v8.90.tar.gz -> d99kris-rapidcsv-v8.90.tar.gz
+Successfully downloaded d99kris-rapidcsv-v8.90.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/d99kris-rapidcsv-v8.90.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/rapidcsv/src/v8.90-936565c436.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/rapidcsv_x64-windows-static-md/share/rapidcsv/copyright
+-- Performing post-build validation
+Starting submission of rapidcsv:x64-windows-static-md@8.90 to 1 binary cache(s) in the background
+Elapsed time to handle rapidcsv:x64-windows-static-md: 1.5 s
+rapidcsv:x64-windows-static-md package ABI: 6f98f37a944280ae5fcaad93bb3a8015da488334160c29262635db7bc3004b37
+Completed submission of nlohmann-json:x64-windows-static-md@3.12.0#1 to 1 binary cache(s) in 60.7 ms
+Installing 9/13 simpleini:x64-windows-static-md@4.25...
+Building simpleini:x64-windows-static-md@4.25...
+Downloading https://github.com/brofield/simpleini/archive/v4.25.tar.gz -> brofield-simpleini-v4.25.tar.gz
+Successfully downloaded brofield-simpleini-v4.25.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/brofield-simpleini-v4.25.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/simpleini/src/v4.25-ce9cf217ce.clean
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/simpleini_x64-windows-static-md/include/SimpleIni.h
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/simpleini_x64-windows-static-md/include/ConvertUTF.h
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/simpleini_x64-windows-static-md/include/ConvertUTF.c
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/simpleini_x64-windows-static-md/share/simpleini/copyright
+-- Performing post-build validation
+Starting submission of simpleini:x64-windows-static-md@4.25 to 1 binary cache(s) in the background
+Elapsed time to handle simpleini:x64-windows-static-md: 826 ms
+simpleini:x64-windows-static-md package ABI: 9cff4cb7e5e59c6e48369eb6c68a3a8735bb19cb968262601b7a85e23a656d20
+Completed submission of rapidcsv:x64-windows-static-md@8.90 to 1 binary cache(s) in 39.5 ms
+Installing 10/13 spdlog:x64-windows-static-md@1.16.0...
+Building spdlog:x64-windows-static-md@1.16.0...
+Downloading https://github.com/gabime/spdlog/archive/v1.16.0.tar.gz -> gabime-spdlog-v1.16.0.tar.gz
+Successfully downloaded gabime-spdlog-v1.16.0.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/gabime-spdlog-v1.16.0.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/spdlog/src/v1.16.0-e349c3b9b7.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/spdlog_x64-windows-static-md/lib/pkgconfig/spdlog.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/spdlog_x64-windows-static-md/debug/lib/pkgconfig/spdlog.pc
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/spdlog_x64-windows-static-md/share/spdlog/usage
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/spdlog_x64-windows-static-md/share/spdlog/copyright
+-- Performing post-build validation
+Starting submission of spdlog:x64-windows-static-md@1.16.0 to 1 binary cache(s) in the background
+Elapsed time to handle spdlog:x64-windows-static-md: 7.2 s
+spdlog:x64-windows-static-md package ABI: 4f55540666bb71423cafa01f6cda48c76ac0547e6b7f976015abf95211898c1c
+Completed submission of simpleini:x64-windows-static-md@4.25 to 1 binary cache(s) in 45.7 ms
+Installing 11/13 stb:x64-windows-static-md@2024-07-29#1...
+Building stb:x64-windows-static-md@2024-07-29#1...
+Downloading https://github.com/nothings/stb/archive/f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz -> nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+Successfully downloaded nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/nothings-stb-f75e8d1cad7d90d72ef7a4661f1b994ef78b4e31.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/stb/src/4ef78b4e31-bf024d35de.clean
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/FindStb.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/vcpkg-cmake-wrapper.cmake
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/usage
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/stb_x64-windows-static-md/share/stb/copyright
+-- Performing post-build validation
+Starting submission of stb:x64-windows-static-md@2024-07-29#1 to 1 binary cache(s) in the background
+Elapsed time to handle stb:x64-windows-static-md: 1.1 s
+stb:x64-windows-static-md package ABI: c88e9bb599a5a4c46861b2be043df094847029323aebc40bd414b2bdc7cc6c12
+Installing 12/13 toml11:x64-windows-static-md@4.4.0...
+Building toml11:x64-windows-static-md@4.4.0...
+Downloading https://github.com/ToruNiina/toml11/archive/v4.4.0.tar.gz -> ToruNiina-toml11-v4.4.0.tar.gz
+Successfully downloaded ToruNiina-toml11-v4.4.0.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/ToruNiina-toml11-v4.4.0.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/toml11/src/v4.4.0-e6c50d7814.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/toml11_x64-windows-static-md/share/toml11/copyright
+-- Performing post-build validation
+Starting submission of toml11:x64-windows-static-md@4.4.0 to 1 binary cache(s) in the background
+Elapsed time to handle toml11:x64-windows-static-md: 2.5 s
+toml11:x64-windows-static-md package ABI: 8963431d10068537c7fd42ea028226a67651ffde24278ac3c5d1a861d0ddac41
+Completed submission of spdlog:x64-windows-static-md@1.16.0 to 1 binary cache(s) in 1.1 s
+Completed submission of stb:x64-windows-static-md@2024-07-29#1 to 1 binary cache(s) in 84 ms
+Installing 13/13 xbyak:x64-windows-static-md@7.28...
+Building xbyak:x64-windows-static-md@7.28...
+Downloading https://github.com/herumi/xbyak/archive/v7.28.tar.gz -> herumi-xbyak-v7.28.tar.gz
+Successfully downloaded herumi-xbyak-v7.28.tar.gz
+-- Extracting source D:/a/SkyrimPainter/SkyrimPainter/vcpkg/downloads/herumi-xbyak-v7.28.tar.gz
+-- Using source at D:/a/SkyrimPainter/SkyrimPainter/vcpkg/buildtrees/xbyak/src/v7.28-a06d7369c4.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-dbg
+-- Building x64-windows-static-md-rel
+-- Installing: D:/a/SkyrimPainter/SkyrimPainter/vcpkg/packages/xbyak_x64-windows-static-md/share/xbyak/copyright
+-- Performing post-build validation
+Starting submission of xbyak:x64-windows-static-md@7.28 to 1 binary cache(s) in the background
+Elapsed time to handle xbyak:x64-windows-static-md: 1.5 s
+xbyak:x64-windows-static-md package ABI: c499e475e249f2b59b4c4e5da9d432b67a908954f52bdb000094c3a423769086
+Installed contents are licensed to you by owners. Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Packages installed in this vcpkg installation declare the following licenses:
+(MIT OR CC-PDDC)
+BSD-3-Clause
+MIT
+The DirectXMath package provides CMake targets:
+
+    find_package(directxmath CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE Microsoft::DirectXMath)
+
+The DirectX Tool Kit for DX11 package provides CMake targets:
+
+    find_package(directxtk CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE Microsoft::DirectXTK)
+
+The package fmt provides CMake targets:
+
+    find_package(fmt CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE fmt::fmt)
+
+    # Or use the header-only version
+    find_package(fmt CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE fmt::fmt-header-only)
+
+imgui provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(imgui CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE imgui::imgui)
+
+The package nlohmann-json provides CMake targets:
+
+    find_package(nlohmann_json CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE nlohmann_json::nlohmann_json)
+
+The package nlohmann-json can be configured to not provide implicit conversions via a custom triplet file:
+
+    set(nlohmann-json_IMPLICIT_CONVERSIONS OFF)
+
+For more information, see the docs here:
+    
+    https://json.nlohmann.me/api/macros/json_use_implicit_conversions/
+
+rapidcsv is header-only and can be used from CMake via:
+
+  find_path(RAPIDCSV_INCLUDE_DIRS "rapidcsv.h")
+  target_include_directories(main PRIVATE ${RAPIDCSV_INCLUDE_DIRS})
+
+simpleini is header-only and can be used from CMake via:
+
+  find_path(SIMPLEINI_INCLUDE_DIRS "ConvertUTF.c")
+  target_include_directories(main PRIVATE ${SIMPLEINI_INCLUDE_DIRS})
+
+The package spdlog provides CMake targets:
+
+    find_package(spdlog CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE spdlog::spdlog)
+
+    # Or use the header-only version
+    find_package(spdlog CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE spdlog::spdlog_header_only)
+
+The package stb provides CMake targets:
+
+    find_package(Stb REQUIRED)
+    target_include_directories(main PRIVATE ${Stb_INCLUDE_DIR})
+toml11 provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(toml11 CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE toml11::toml11)
+
+xbyak provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(xbyak CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE xbyak::xbyak)
+
+Completed submission of toml11:x64-windows-static-md@4.4.0 to 1 binary cache(s) in 51.7 ms
+Waiting for 1 remaining binary cache submissions...
+Completed submission of xbyak:x64-windows-static-md@7.28 to 1 binary cache(s) in 50.3 ms (1/1)
+All requested installations completed successfully in: 59 s
+-- Running vcpkg install - done
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.20348.
+-- The CXX compiler identification is MSVC 19.44.35230.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+Options:
+	Enable Xbyak: OFF
+	Enable Patch Safety Checks: ON
+	Enable Skyrim SE: ON
+	Enable Skyrim AE: ON
+	Enable Skyrim VR: OFF
+	Build Tests: OFF
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- The C compiler identification is MSVC 19.44.35230.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+Parsing commonlibsse_plugin_version 0.10.1
+Setting minor version to 10
+Setting patch version to 1
+Parsing ADD_COMMONLIBSSE_PLUGIN_MINIMUM_SKSE_VERSION 0
+-- Configuring done (83.2s)
+-- Generating done (0.3s)
+-- Build files have been written to: D:/a/SkyrimPainter/SkyrimPainter/build
